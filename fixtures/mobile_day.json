@@ -1,0 +1,42 @@
+{
+  "day": "2026-05-01",
+  "hotspots": [
+    {"id": "hs-alpha", "city": "Miami", "lat": 25.7617, "lon": -80.1918, "coverage_quality": 0.94},
+    {"id": "hs-bravo", "city": "Phoenix", "lat": 33.4484, "lon": -112.0740, "coverage_quality": 0.81},
+    {"id": "hs-charlie", "city": "Austin", "lat": 30.2672, "lon": -97.7431, "coverage_quality": 0.72},
+    {"id": "hs-delta", "city": "Denver", "lat": 39.7392, "lon": -104.9903, "coverage_quality": 0.63},
+    {"id": "hs-echo", "city": "Seattle", "lat": 47.6062, "lon": -122.3321, "coverage_quality": 0.52}
+  ],
+  "events": [
+    {"event_id": "ev-001", "hotspot_id": "hs-alpha", "kind": "heartbeat", "minute": 0, "value": 1.0, "quality": 1.0},
+    {"event_id": "ev-002", "hotspot_id": "hs-alpha", "kind": "heartbeat", "minute": 60, "value": 1.0, "quality": 1.0},
+    {"event_id": "ev-003", "hotspot_id": "hs-alpha", "kind": "heartbeat", "minute": 120, "value": 1.0, "quality": 1.0},
+    {"event_id": "ev-004", "hotspot_id": "hs-alpha", "kind": "speedtest", "minute": 122, "value": 108.0, "quality": 0.96},
+    {"event_id": "ev-005", "hotspot_id": "hs-alpha", "kind": "data_transfer", "minute": 180, "value": 820.0, "quality": 1.0},
+    {"event_id": "ev-006", "hotspot_id": "hs-alpha", "kind": "subscriber_location", "minute": 210, "value": 42.0, "quality": 0.98},
+    {"event_id": "ev-007", "hotspot_id": "hs-alpha", "kind": "coverage_object", "minute": 240, "value": 1.0, "quality": 0.94},
+    {"event_id": "ev-008", "hotspot_id": "hs-bravo", "kind": "heartbeat", "minute": 0, "value": 1.0, "quality": 1.0},
+    {"event_id": "ev-009", "hotspot_id": "hs-bravo", "kind": "heartbeat", "minute": 90, "value": 1.0, "quality": 0.85},
+    {"event_id": "ev-010", "hotspot_id": "hs-bravo", "kind": "speedtest", "minute": 100, "value": 64.0, "quality": 0.82},
+    {"event_id": "ev-011", "hotspot_id": "hs-bravo", "kind": "data_transfer", "minute": 150, "value": 390.0, "quality": 0.9},
+    {"event_id": "ev-012", "hotspot_id": "hs-bravo", "kind": "subscriber_location", "minute": 180, "value": 155.0, "quality": 0.72},
+    {"event_id": "ev-013", "hotspot_id": "hs-bravo", "kind": "coverage_object", "minute": 220, "value": 1.0, "quality": 0.81},
+    {"event_id": "ev-014", "hotspot_id": "hs-charlie", "kind": "heartbeat", "minute": 0, "value": 1.0, "quality": 1.0},
+    {"event_id": "ev-015", "hotspot_id": "hs-charlie", "kind": "heartbeat", "minute": 180, "value": 1.0, "quality": 0.55},
+    {"event_id": "ev-016", "hotspot_id": "hs-charlie", "kind": "speedtest", "minute": 190, "value": 31.0, "quality": 0.61},
+    {"event_id": "ev-017", "hotspot_id": "hs-charlie", "kind": "data_transfer", "minute": 210, "value": 160.0, "quality": 0.7},
+    {"event_id": "ev-018", "hotspot_id": "hs-charlie", "kind": "subscriber_location", "minute": 230, "value": 98.0, "quality": 0.86},
+    {"event_id": "ev-019", "hotspot_id": "hs-charlie", "kind": "coverage_object", "minute": 260, "value": 1.0, "quality": 0.72},
+    {"event_id": "ev-020", "hotspot_id": "hs-delta", "kind": "heartbeat", "minute": 0, "value": 1.0, "quality": 1.0},
+    {"event_id": "ev-021", "hotspot_id": "hs-delta", "kind": "speedtest", "minute": 75, "value": 18.0, "quality": 0.44},
+    {"event_id": "ev-022", "hotspot_id": "hs-delta", "kind": "data_transfer", "minute": 110, "value": 75.0, "quality": 0.6},
+    {"event_id": "ev-023", "hotspot_id": "hs-delta", "kind": "subscriber_location", "minute": 144, "value": 310.0, "quality": 0.35},
+    {"event_id": "ev-024", "hotspot_id": "hs-delta", "kind": "coverage_object", "minute": 200, "value": 1.0, "quality": 0.63},
+    {"event_id": "ev-025", "hotspot_id": "hs-echo", "kind": "heartbeat", "minute": 0, "value": 1.0, "quality": 1.0},
+    {"event_id": "ev-026", "hotspot_id": "hs-echo", "kind": "speedtest", "minute": 70, "value": 7.0, "quality": 0.25},
+    {"event_id": "ev-027", "hotspot_id": "hs-echo", "kind": "data_transfer", "minute": 130, "value": 20.0, "quality": 0.45},
+    {"event_id": "ev-028", "hotspot_id": "hs-echo", "kind": "subscriber_location", "minute": 190, "value": 520.0, "quality": 0.18},
+    {"event_id": "ev-029", "hotspot_id": "hs-echo", "kind": "coverage_object", "minute": 230, "value": 1.0, "quality": 0.52}
+  ]
+}
+

@@ -1,0 +1,12 @@
+.venv/
+.pytest_cache/
+.ruff_cache/
+__pycache__/
+*.pyc
+*.egg-info/
+runs/
+outputs/
+data/
+.mobile-verifier-sim.lock
+.DS_Store
+
