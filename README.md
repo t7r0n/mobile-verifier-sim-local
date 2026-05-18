@@ -4,7 +4,18 @@ Mobile Verifier Sim Local is an offline reference implementation for determinist
 
 It uses synthetic protobuf-shaped event envelopes for heartbeats, speed tests, data sessions, subscriber-location pings, and coverage objects. The project does not call external APIs, does not require chain access, and contains no production network data or credentials.
 
-## Quick Start
+## Why this exists
+
+Offline deterministic mobile reward replay and explainability simulator.
+
+## System behavior
+
+- Builds a compact fixture set around offline deterministic mobile reward replay and explainability simulator.
+- Separates signal, failure, and reporting code so `Mobile Verifier Sim Local` can be audited without a live integration.
+- Writes `mobile-verifier-sim-local` structured outputs before rendering the dashboard, which keeps the UI honest.
+- Uses the `mobile-verifier-sim-local` lockfile and local commands as the reproducibility contract.
+
+## Runbook
 
 ```bash
 uv sync
@@ -14,19 +25,11 @@ uv run mobile-verifier-sim verify
 uv run mobile-verifier-sim dashboard
 ```
 
-Explain one node:
-
 ```bash
 uv run mobile-verifier-sim explain hs-alpha
 ```
 
-Run a what-if:
-
-```bash
-uv run mobile-verifier-sim what-if --speedtest-multiplier 1.25 --location-radius-m 180
-```
-
-## Outputs
+## Inspection points
 
 - `runs/latest/rewards.duckdb`
 - `outputs/rewards.json`
@@ -35,9 +38,8 @@ uv run mobile-verifier-sim what-if --speedtest-multiplier 1.25 --location-radius
 - `outputs/receipt.json`
 - `outputs/summary.json`
 - `outputs/dashboard.html`
-- `outputs/demo_pack/`
 
-## Validation
+## Verification
 
 ```bash
 uv run ruff check .
@@ -46,3 +48,6 @@ uv run mobile-verifier-sim benchmark
 uv run mobile-verifier-sim verify
 ```
 
+## Privacy model
+
+Every example in `mobile-verifier-sim-local` is fabricated for repeatability. Generated outputs are rebuildable artifacts, not source material.
